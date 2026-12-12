@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Native Spring Wildflowers of Indiana</title>
+</head>
+<body>
+    <script>
+        // Create the header and its title.
+        const header = document.createElement("header");
+        const heading = document.createElement("h1");
+        heading.textContent = "Native Spring Wildflowers of Indiana";
+        heading.style.textAlign = "center";
+        header.appendChild(heading);
+        document.body.appendChild(header);
+
+        // Add a short introduction.
+        const paragraph = document.createElement("p");
+        paragraph.textContent = "Each spring, native wildflowers bloom in Indiana’s woodlands. Look for these three on a spring walk.";
+        document.body.appendChild(paragraph);
+
+        // Create a numbered list and add one item for each flower.
+        const list = document.createElement("ol");
+        const flowers = [
+            "Virginia bluebells – pink buds open into clusters of blue, bell-shaped flowers.",
+            "Dutchman’s breeches – white flowers look like tiny pairs of pants hanging upside down.",
+            "Yellow trout lily – yellow flowers nod above leaves mottled with spots."
+        ];
+
+        for (const flower of flowers) {
+            const item = document.createElement("li");
+            item.textContent = flower;
+            list.appendChild(item);
+        }
+
+        document.body.appendChild(list);
+    </script>
+</body>
+</html>
